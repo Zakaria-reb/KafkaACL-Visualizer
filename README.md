@@ -264,23 +264,12 @@ docker build --build-arg VITE_API_URL=http://mon-api.com ./frontend
 
 ## Fonctionnalités
 
-- ✅ Tableau ACL filtrable (principal, opération, permission)
-- ✅ Graphe de visualisation principal → topic (ReactFlow)
-- ✅ Alertes sécurité automatiques (CRITICAL / HIGH / MEDIUM / LOW)
-- ✅ Liste des topics avec nombre de partitions
-- ✅ Création de topics depuis l'interface
-- ✅ Dashboard résumé (total ACL, topics, alertes, principals)
-- ✅ Retry automatique si Kafka démarre lentement
-- ✅ Gestion d'erreurs complète (backend + frontend)
+- Tableau ACL filtrable (principal, opération, permission)
+- Graphe de visualisation principal → topic (ReactFlow)
+- Alertes sécurité automatiques (CRITICAL / HIGH / MEDIUM / LOW)
+- Liste des topics avec nombre de partitions
+- Création de topics depuis l'interface
+- Dashboard résumé (total ACL, topics, alertes, principals)
+- Retry automatique si Kafka démarre lentement
+- Gestion d'erreurs complète (backend + frontend)
 
----
-
-## Pour aller plus loin
-
-- [ ] Auth JWT (protéger l'API admin)
-- [ ] WebSocket pour mises à jour temps réel
-- [ ] Export PDF des rapports d'audit
-- [ ] Historique des ACL (comparer avant/après)
-- [ ] Support SASL/SSL pour Kafka sécurisé
-- [ ] Cache Redis pour éviter trop de requêtes Kafka
-- [ ] Pagination pour les gros clusters
