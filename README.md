@@ -2,7 +2,7 @@
 
 ## Démo
 
-<img width="1846" height="939" alt="Image" src="https://github.com/user-attachments/assets/92b47754-db6a-4225-8781-a1b78b3324fd" />
+<video src="https://github.com/user-attachments/assets/1ee0efaf-e765-499f-9e9b-33a69dd12031" controls autoplay loop muted width="100%"></video>
 
 Interface web pour visualiser, analyser et surveiller les ACL Apache Kafka.
 
