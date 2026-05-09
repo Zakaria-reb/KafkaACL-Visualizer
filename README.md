@@ -2,7 +2,7 @@
 
 ## Démo
 
-[![Voir la démo](miniature.png)](./KafkaACL_Visualizer.mp4)
+[![Voir la démo](miniature.jpg)](./KafkaACL_Visualizer.mp4)
 
 Interface web pour visualiser, analyser et surveiller les ACL Apache Kafka.
 
