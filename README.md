@@ -1,5 +1,9 @@
 # KafkaACL Visualizer
 
+## Démo
+
+<video src="KafkaACL_Visualizer.mp4" controls width="100%"></video>
+
 Interface web pour visualiser, analyser et surveiller les ACL Apache Kafka.
 
 **Stack** : React (Vite) + Flask + confluent-kafka + Docker
